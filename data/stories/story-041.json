@@ -1,0 +1,332 @@
+{
+  "id": "story-041",
+  "title": "The Little Magpie Who Gave Away Her Shiny Things",
+  "titleZh": "送出闪亮宝贝的小喜鹊",
+  "theme": "慷慨",
+  "themeEn": "Generosity",
+  "publishDate": "2026-12-03",
+  "coverEmoji": "🐦",
+  "coverImage": "assets/images/story-041-cover.png",
+  "illustrations": [
+    {
+      "paragraphId": "p3",
+      "image": "assets/images/story-041-scene-1.png",
+      "alt": "A small magpie with glossy black and white feathers and a long dark tail, perched on the rim of a messy nest built entirely out of shiny things - a dented silver bottle cap, a strip of silver foil, a round blue glass bead, a brass button - set in the hollow of an old elm tree, she is holding the blue glass bead up in her claws and looking at it proudly, above her on a higher branch sits a larger older magpie watching her quietly, warm golden morning sunlight making the treasures sparkle, soft green and gold autumn valley blurred far behind, children's book illustration, coloured pencil drawing style, soft grainy pencil texture, visible pencil strokes, gentle cross-hatching, warm muted palette of amber, moss green and slate blue, ONLY two magpies, NO other animals, NO humans, NO text"
+    },
+    {
+      "paragraphId": "p21",
+      "image": "assets/images/story-041-scene-2.png",
+      "alt": "A small magpie with black and white feathers standing at the very edge of her nest high in an old elm tree, her head tipped down and her shoulders hunched, looking down at a tiny brown harvest mouse with big round ears and a thin tail who stands far below in frost-white frozen grass at the foot of the trunk, the little mouse is shivering with her paws held together, the nest behind the magpie is stuffed with shiny objects, the whole meadow is white with hard frost and the sky is pale cold grey-blue, children's book illustration, coloured pencil drawing style, soft grainy pencil texture, visible pencil strokes, gentle cross-hatching, cold pale palette of frost white, grey-blue and one warm brown accent, ONLY one magpie and one tiny mouse, NO other animals, NO humans, NO text"
+    },
+    {
+      "paragraphId": "p43",
+      "image": "assets/images/story-041-scene-3.png",
+      "alt": "Inside the hollow of an old elm tree at night, five magpies with black and white feathers and one tiny brown harvest mouse are huddled close together and fast asleep in a nest woven from a red ribbon, yellow thread, white feathers and warm grey fur, one magpie in the middle has a green glass marble tucked under her wing, the hollow curves around them like a little room, outside the opening the branches are white with frost and a deep blue night sky with a few cold stars glows behind them, warm golden light inside the hollow, children's book illustration, coloured pencil drawing style, soft grainy pencil texture, visible pencil strokes, gentle cross-hatching, deep blue and frost white outside with a warm amber glow inside, ONLY six birds and one small mouse, NO other animals, NO humans, NO text"
+    }
+  ],
+  "summary": "At the end of Mill Lane, in the hollow of an old elm, lives Chime the magpie - and magpies are the collectors of the bird world. Her nest is not made of twigs and moss like other nests. It is made of treasure: a bottle cap the colour of a new coin, a strip of silver foil, a glass bead as blue as a winter sky, and a brass button that rings when you tap it. Chime knows every piece and exactly where she found it. When Nell the harvest mouse asks to borrow just one small piece of foil to patch her family's leaking roof, Chime says no - because the rain would spoil it, and then it would not shine. Then the frost comes three weeks early and hard, the mill wheel freezes, and the mice are living under it with a hole full of ice. Chime sits in her treasure and has to decide what a shiny thing is actually for. What she gives away is not the end of her collection. It is the beginning of something she could never have found by flying three fields to fetch it."
+  ,
+  "moral": "Chime learned that a treasure you keep is only yours, and it stays exactly as big as it is. A treasure you give away becomes part of everybody who receives it - and it always finds its way back to you, usually softer than it left. She also learned that giving is not the same as losing. Her nest looked emptier and her valley looked fuller, and by the end of that first hard night she could not tell the difference any more. The things you own are the smallest thing you have. The people who come and sit under your tree are the treasure.",
+  "moralZh": "琪姆明白了：留着不放的宝贝，只属于你一个人，也永远只有那么大；而送出去的宝贝，会变成收到它的人身上的一部分——而且它总会以另一种方式回到你身边，往往比你送出去时更柔软。她还明白了，给予并不等于失去。她的巢看起来更空了，她的山谷却更满了，到那个寒冷夜晚的尽头，她已经分不清这两件事有什么不同。你拥有的东西，其实是你身上最小的那部分；那些愿意来你的树下坐一坐的人，才是真正的宝贝。",
+  "vocabulary": [
+    { "word": "magpie", "phonetic": "/ˈmæɡpaɪ/", "meaning": "喜鹊" },
+    { "word": "hollow", "phonetic": "/ˈhɒləʊ/", "meaning": "树洞；（树干的）空心凹陷处" },
+    { "word": "hoard", "phonetic": "/hɔːd/", "meaning": "囤积；储藏起来的一堆东西" },
+    { "word": "treasure", "phonetic": "/ˈtreʒə(r)/", "meaning": "宝物；珍宝" },
+    { "word": "glitter", "phonetic": "/ˈɡlɪtə(r)/", "meaning": "闪闪发光；闪光" },
+    { "word": "shimmer", "phonetic": "/ˈʃɪmə(r)/", "meaning": "微微闪烁；泛着微光" },
+    { "word": "foil", "phonetic": "/fɔɪl/", "meaning": "锡箔；铝箔纸" },
+    { "word": "thimble", "phonetic": "/ˈθɪmbl/", "meaning": "顶针（缝纫时套在手指上的小套）" },
+    { "word": "borrow", "phonetic": "/ˈbɒrəʊ/", "meaning": "借（进来用，之后要还）" },
+    { "word": "lend", "phonetic": "/lend/", "meaning": "借给；把东西借出去" },
+    { "word": "frost", "phonetic": "/frɒst/", "meaning": "霜；霜冻" },
+    { "word": "shiver", "phonetic": "/ˈʃɪvə(r)/", "meaning": "发抖；哆嗦" },
+    { "word": "patch", "phonetic": "/pætʃ/", "meaning": "补丁；修补（破洞）" },
+    { "word": "generous", "phonetic": "/ˈdʒenərəs/", "meaning": "慷慨的；大方的" },
+    { "word": "snug", "phonetic": "/snʌɡ/", "meaning": "温暖舒适的；不受风寒的" }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "At the end of Mill Lane, where the road turns to mud and then to grass, there stands an old elm tree with a hollow in its side. In that hollow lives a magpie named Chime. Magpies are the collectors of the bird world. If something shines, a magpie will find it. And Chime had found more shining things than any magpie in the valley."
+    },
+    {
+      "id": "p2",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Her nest was not made of twigs and moss like other nests. It was made of treasure. A bottle cap the colour of a new coin. A strip of silver foil from a chocolate bar. A glass bead as blue as a winter sky. A brass button that had once been on a sailor's coat. Chime knew every single piece, and she knew exactly where she had found it."
+    },
+    {
+      "id": "p3",
+      "speaker": "Chime",
+      "speakerZh": "小喜鹊琪姆",
+      "text": "(sitting on the rim of her nest, turning the blue bead in the morning light) \"Look, Mama. Look how the bead catches the sun. It makes a little blue star on the bark. I found it by the well. And this button - do you hear it? It rings when I tap it. Ting. Ting. Everything in my nest rings, or shines, or both.\""
+    },
+    {
+      "id": "p4",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Mama Magpie was sitting on the branch above, and she was not looking at the bead. She was looking at the nest."
+    },
+    {
+      "id": "p5",
+      "speaker": "Mama Magpie",
+      "speakerZh": "喜鹊妈妈",
+      "text": "(gently, in the way mothers say a thing twice) \"It is a beautiful nest, Chime. But a nest packed to the top with hard, shiny things has no room left for anything soft. When the cold comes, you will want something soft.\""
+    },
+    {
+      "id": "p6",
+      "speaker": "Chime",
+      "speakerZh": "小喜鹊琪姆",
+      "text": "(fluffing out her black and white feathers) \"I am a magpie, Mama. Magpies do not need soft. Magpies need shiny.\""
+    },
+    {
+      "id": "p7",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Mama Magpie said nothing more. Mothers often do not."
+    },
+    {
+      "id": "p8",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "That afternoon, a small brown face appeared at the foot of the elm. It was Nell, a harvest mouse who lived with her family under the mill wheel, in a nest of dry grass and stolen wool."
+    },
+    {
+      "id": "p9",
+      "speaker": "Nell",
+      "speakerZh": "小禾鼠内尔",
+      "text": "(calling up, her voice very small) \"Excuse me! Chime! Are you home? I - I wanted to ask you something. My little brothers are coming to stay, and our roof has a hole in it. A big one. And I saw, last week, that you have a piece of silver foil. Just a small piece. Could I borrow it? Only until spring. I would give it back.\""
+    },
+    {
+      "id": "p10",
+      "speaker": "Chime",
+      "speakerZh": "小喜鹊琪姆",
+      "text": "(looking down over the edge of her treasure, her head on one side) \"Borrow? Nell, this foil came from a chocolate bar that a boy dropped by the bridge. I flew three fields to get it before the wind did. If I lend it to you, the rain will spoil it, and then it will not shine any more.\""
+    },
+    {
+      "id": "p11",
+      "speaker": "Nell",
+      "speakerZh": "小禾鼠内尔",
+      "text": "(after a pause) \"Oh. All right. I understand.\""
+    },
+    {
+      "id": "p12",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "And she went away, her thin tail dragging a line in the dust. Chime watched her go, and then she turned the foil over in her claws. It still shone. It shone beautifully. It just did not shine for anyone."
+    },
+    {
+      "id": "p13",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "A little later, a heavy black shape landed on the branch beside her. It was Corvin the crow, who was older than the elm and twice as clever, and who traded in shiny things the way other birds trade in seeds."
+    },
+    {
+      "id": "p14",
+      "speaker": "Corvin",
+      "speakerZh": "老乌鸦科文",
+      "text": "(in his slow, rusty voice) \"Chime. I have been watching you. You have the best collection in the valley. So I will make you an offer. My marble - real glass, a green one, from a garden - for your brass button. One for one. Fair.\""
+    },
+    {
+      "id": "p15",
+      "speaker": "Chime",
+      "speakerZh": "小喜鹊琪姆",
+      "text": "(her claws tightening on the button) \"The marble is beautiful. I will say that. But the button rings. The marble does not ring. No. No, thank you, Corvin.\""
+    },
+    {
+      "id": "p16",
+      "speaker": "Corvin",
+      "speakerZh": "老乌鸦科文",
+      "text": "(chuckling as he lifted off the branch) \"As you like. But hear an old crow's word: a hoard is a heavy thing to carry. And it gets heavier every winter.\""
+    },
+    {
+      "id": "p17",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Chime did not think about that. She had a nest to count."
+    },
+    {
+      "id": "p18",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Then the frost came. Not in December, as it should have, but in late October - three weeks early - and it came hard. One morning the mill pond was not water but a grey skin of ice. The grass was white and stiff. And the mill wheel, which had been turning for a hundred years, stopped turning, because the stream beneath it had frozen solid."
+    },
+    {
+      "id": "p19",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "That was the trouble. The harvest mice did not live beside the mill wheel. They lived under it - in a hollow of dry grass that was now frozen, and wet, and open to the sky through a hole in the roof."
+    },
+    {
+      "id": "p20",
+      "speaker": "Nell",
+      "speakerZh": "小禾鼠内尔",
+      "text": "(at the foot of the elm again, shaking so hard her voice came out in pieces) \"Chime. Please. My brothers are so cold they have stopped talking. The hole in our roof is full of ice. I am not asking to keep it. I am asking to borrow it. Please.\""
+    },
+    {
+      "id": "p21",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Chime looked down at Nell. Then she looked at her nest - at the foil, the cap, the bead, the button, all of it glittering in the cold white light, all of it perfectly dry, all of it hers."
+    },
+    {
+      "id": "p22",
+      "speaker": "Chime",
+      "speakerZh": "小喜鹊琪姆",
+      "text": "(very quietly, to herself) \"It is only foil. It is only a piece of foil.\""
+    },
+    {
+      "id": "p23",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "But it was not only foil. It was the foil she had flown three fields for. It was the best piece in her nest. She sat very still for a long moment, and her long tail, which never stopped moving, went completely still."
+    },
+    {
+      "id": "p24",
+      "speaker": "Chime",
+      "speakerZh": "小喜鹊琪姆",
+      "text": "(standing up suddenly) \"Wait there. Do not go.\""
+    },
+    {
+      "id": "p25",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "She pulled the silver foil out of the weave of her nest. It came away with a small tearing sound, like a page turning in a book. She carried it down through the branches and put it into Nell's paws."
+    },
+    {
+      "id": "p26",
+      "speaker": "Chime",
+      "speakerZh": "小喜鹊琪姆",
+      "text": "(gruffly, because she did not want to be thanked) \"Here. Mind the corners, they tear. And - and bring it back in spring, if you can. It does not have to be spring exactly. Whenever.\""
+    },
+    {
+      "id": "p27",
+      "speaker": "Nell",
+      "speakerZh": "小禾鼠内尔",
+      "text": "(holding the foil against her chest with both paws, her eyes very round) \"Chime. Oh, Chime.\""
+    },
+    {
+      "id": "p28",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "The harvest mice patched their roof that afternoon. The foil covered the hole, and the frost slid off it, and inside the hollow of dry grass the cold stopped coming in. Nell's brothers began to talk again. They talked about how warm it was. They talked about it all night."
+    },
+    {
+      "id": "p29",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Word travels fast in a valley in October. The next morning there was a sparrow on the branch - a thin young one with a crooked wing - who had no cup to drink from, because his cup had cracked in the frost."
+    },
+    {
+      "id": "p30",
+      "speaker": "Sparrow",
+      "speakerZh": "小麻雀",
+      "text": "(shyly, hopping from one foot to the other) \"I am sorry to ask. Everyone says you are the one with things. Could I borrow something small? Something that holds water? Only for a while.\""
+    },
+    {
+      "id": "p31",
+      "speaker": "Chime",
+      "speakerZh": "小喜鹊琪姆",
+      "text": "(a long breath in, a long breath out) \"...I have a thimble.\""
+    },
+    {
+      "id": "p32",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "The thimble went. Then the glass bead went to a vole family who had lost their lamp - because a blue bead held up to the sun makes a small blue light, and a small blue light is better than no light at all. Then the bottle cap went to a fledgling who had nothing to play with, and had been playing with a stone."
+    },
+    {
+      "id": "p33",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "By evening, Chime's nest was nearly empty. She sat in the middle of it, in the hollow of the elm, and the wind came through the branches and touched her back. For the first time in her life, she had nothing to count."
+    },
+    {
+      "id": "p34",
+      "speaker": "Chime",
+      "speakerZh": "小喜鹊琪姆",
+      "text": "(her voice very small, like Nell's had been) \"Mama. My nest is empty.\""
+    },
+    {
+      "id": "p35",
+      "speaker": "Mama Magpie",
+      "speakerZh": "喜鹊妈妈",
+      "text": "(landing beside her, close enough that their feathers touched) \"Is it? Look again. Look down, not in.\""
+    },
+    {
+      "id": "p36",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Chime looked down. At the foot of the elm, in the frozen grass, a small crowd had gathered. Nell and her brothers. The young sparrow with the crooked wing. The vole family. And behind them, along the fence, the whole magpie flock, watching."
+    },
+    {
+      "id": "p37",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Corvin the crow landed on the lowest branch. He was carrying something in his beak. He set it down in front of Chime. It was the green glass marble."
+    },
+    {
+      "id": "p38",
+      "speaker": "Corvin",
+      "speakerZh": "老乌鸦科文",
+      "text": "(gruffly) \"One for one, I said. You gave. So now I give. That is how a trade works, when you do it properly.\""
+    },
+    {
+      "id": "p39",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Then the flock began to move. A magpie from the mill brought a strip of red ribbon. Another brought a curl of yellow thread. Another brought a white feather, and another a piece of tin that shone like a little mirror. They did not give her their treasures. They gave her their spare things - the things they had two of, or did not need. And they gave them without being asked."
+    },
+    {
+      "id": "p40",
+      "speaker": "Nell",
+      "speakerZh": "小禾鼠内尔",
+      "text": "(climbing up onto the branch, out of breath, something red in her paws) \"I cannot give the foil back yet. It is still on our roof. But I found this in the mill. It is not shiny. I hope that is all right.\""
+    },
+    {
+      "id": "p41",
+      "speaker": "Chime",
+      "speakerZh": "小喜鹊琪姆",
+      "text": "(taking the red ribbon very carefully in her beak) \"It is soft.\""
+    },
+    {
+      "id": "p42",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "It was. It was the softest thing that had ever been in her nest."
+    },
+    {
+      "id": "p43",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "That night the wind came again, and the frost came with it, and the whole valley was white and hard and ringing like a bell. But in the hollow of the old elm, five magpies and one small harvest mouse were pressed together in a nest of ribbon and thread and feathers and warm grey fur - and nobody was cold."
+    },
+    {
+      "id": "p44",
+      "speaker": "Chime",
+      "speakerZh": "小喜鹊琪姆",
+      "text": "(in the dark, half asleep) \"Mama. I still have one shiny thing.\""
+    },
+    {
+      "id": "p45",
+      "speaker": "Mama Magpie",
+      "speakerZh": "喜鹊妈妈",
+      "text": "\"Which one?\""
+    },
+    {
+      "id": "p46",
+      "speaker": "Chime",
+      "speakerZh": "小喜鹊琪姆",
+      "text": "(sleepily) \"The marble. Corvin gave it to me. It is the only thing in my nest that I did not find myself.\""
+    },
+    {
+      "id": "p47",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "And that, she decided, was the best treasure of all - because a thing you find is only yours, but a thing you are given is a piece of somebody else. In spring, when the ice let go of the mill wheel and the foil came home, Chime did not put it back inside the wall of her nest. She hung it on the outside, where the sun could find it. And every morning it threw a small silver star onto the bark, and every morning somebody new came to sit underneath."
+    }
+  ]
+}
