@@ -1,0 +1,259 @@
+{
+  "id": "story-042",
+  "title": "The Little Bat Who Heard the Quietest Song",
+  "titleZh": "听见最轻歌声的小蝙蝠",
+  "theme": "专注",
+  "themeEn": "Focus",
+  "publishDate": "2026-12-10",
+  "coverEmoji": "🦇",
+  "coverImage": "assets/images/story-042-cover.png",
+  "illustrations": [
+    {
+      "paragraphId": "p4",
+      "image": "assets/images/story-042-scene-1.png",
+      "alt": "A small round brown bat with huge ears and kind amber eyes hanging upside down from a mossy branch in a moonlit forest, cupping his ears with his wings as he listens, colourful illustrated sound ripples in the air around him, ferns and bluebells below, soft moonlight, children's book watercolor illustration, translucent washes, soft bleeding edges, visible cold-pressed paper texture, gentle palette of midnight blue, moss green and warm amber, ONLY one little bat, NO other animals, NO humans, NO text"
+    },
+    {
+      "paragraphId": "p17",
+      "image": "assets/images/story-042-scene-2.png",
+      "alt": "A small brown bat with big ears flying low through dark ferns beside a tiny brown field mouse with a little satchel, the mouse looking up anxiously and holding one paw near her mouth as if speaking very quietly, the bat tilting his head and listening intently, a faint silver ribbon of sound between them, moonlit woodland path, children's book watercolor illustration, translucent washes, soft bleeding edges, paper texture, gentle palette of midnight blue, moss green and warm brown, ONLY one bat and one field mouse, NO other animals, NO humans, NO text"
+    },
+    {
+      "paragraphId": "p30",
+      "image": "assets/images/story-042-scene-3.png",
+      "alt": "Inside the hollow of an old oak tree, a small brown bat with big ears standing beside a little brass bell hanging from a twig, one wing raised toward the bell, a tiny golden firefly glowing beside a warm lantern, an older larger bat with silver-tipped ears watching kindly, warm golden light filling the hollow against a deep blue stormy forest outside, children's book watercolor illustration, translucent washes, soft bleeding edges, paper texture, warm amber highlights and soft blue shadows, ONLY one little bat and one older bat, NO mice, NO other animals, NO humans, NO text"
+    }
+  ],
+  "summary": "Bixby the little bat has the biggest ears in Whispering Wood, and he is proud of every sound they catch: rustling leaves, dripping rain, distant thunder, and his own echo. But hearing everything is not the same as listening. When Tula the field mouse asks for help, Bixby answers the wrong question, counts the wrong footsteps, and follows the wrong sound. Then a storm covers the moon, Tula's little brother is lost, and the forest is full of noises that all seem equally urgent. Bixby must learn to let most of the world grow quiet and give one small sound his whole attention. What he discovers is not a louder world, but a quieter, kinder one - and a friend's voice can be clear even when it is barely a whisper.",
+  "moral": "Bixby learned that focusing does not mean shutting out the world. It means choosing one thing to notice and giving it your full attention for a moment. When he stopped chasing every sound, he could hear the one that mattered. Listening carefully is a way of saying, without any words, 'You are important to me.'",
+  "moralZh": "比克西明白了，专注并不是把世界关在门外，而是选择一件事，把全部注意力交给它一会儿。当他不再追逐每一个声音时，他听见了真正重要的那一个。认真倾听，就是在不用说任何话的时候告诉对方：“你对我很重要。”",
+  "vocabulary": [
+    { "word": "focus", "phonetic": "/ˈfəʊkəs/", "meaning": "专注；集中注意力" },
+    { "word": "whisper", "phonetic": "/ˈwɪspə(r)/", "meaning": "低声说；耳语" },
+    { "word": "echo", "phonetic": "/ˈekəʊ/", "meaning": "回声" },
+    { "word": "rustle", "phonetic": "/ˈrʌsl/", "meaning": "沙沙声；（树叶）簌簌作响" },
+    { "word": "distant", "phonetic": "/ˈdɪstənt/", "meaning": "遥远的" },
+    { "word": "thunder", "phonetic": "/ˈθʌndə(r)/", "meaning": "雷声；打雷" },
+    { "word": "noisy", "phonetic": "/ˈnɔɪzi/", "meaning": "吵闹的；充满声音的" },
+    { "word": "attention", "phonetic": "/əˈtenʃn/", "meaning": "注意力；关注" },
+    { "word": "hush", "phonetic": "/hʌʃ/", "meaning": "安静下来；（使）静下来" },
+    { "word": "shrill", "phonetic": "/ʃrɪl/", "meaning": "尖锐刺耳的" },
+    { "word": "faint", "phonetic": "/feɪnt/", "meaning": "微弱的；轻轻的" },
+    { "word": "branch", "phonetic": "/brɑːntʃ/", "meaning": "树枝" },
+    { "word": "hollow", "phonetic": "/ˈhɒləʊ/", "meaning": "树洞；（树干中的）空处" },
+    { "word": "lost", "phonetic": "/lɒst/", "meaning": "迷路的；丢失的" },
+    { "word": "patiently", "phonetic": "/ˈpeɪʃntli/", "meaning": "耐心地" }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "High in the branches of Whispering Wood lived a little bat named Bixby. He had soft brown fur, enormous ears, and a very quick nose that twitched at every sound. Bixby loved sounds. He loved the rustle of leaves, the plip of rain, and the deep rumble of thunder far away."
+    },
+    {
+      "id": "p2",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "He could hear almost everything. A beetle walking on a twig? Plink. A raindrop landing on a broad leaf? Plop. His own voice bouncing off the old oak? Eeeee-kooo! Bixby thought this made him the best listener in the wood."
+    },
+    {
+      "id": "p3",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "But there was one problem. Bixby tried to listen to everything at once."
+    },
+    {
+      "id": "p4",
+      "speaker": "Bixby",
+      "speakerZh": "小蝙蝠比克西",
+      "text": "(hanging upside down, his ears stretched wide) \"Leaves on the left. Rain on the right. Thunder over the hill. An echo under the bridge. Oh! And that beetle again. Plink, plink, plink! What a wonderful, noisy world!\""
+    },
+    {
+      "id": "p5",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "One damp afternoon, Tula the field mouse hurried along the woodland path. She carried a tiny satchel over her shoulder and looked worried."
+    },
+    {
+      "id": "p6",
+      "speaker": "Tula",
+      "speakerZh": "田鼠图拉",
+      "text": "(calling up between cupped paws) \"Bixby! Hello! Could you help me? My little brother Milo needs to find the bluebells by the old oak. The path looks different in the rain, and I cannot see which way to - \""
+    },
+    {
+      "id": "p7",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "But Bixby was busy following a distant woodpecker. Tap-tap-tap. Pause. Tap-tap-tap. Then a shower began to drum on the leaves above him."
+    },
+    {
+      "id": "p8",
+      "speaker": "Bixby",
+      "speakerZh": "小蝙蝠比克西",
+      "text": "(flitting from branch to branch) \"Wait, Tula! I think the bluebells are near the bridge. Or the hill. Or perhaps that very loud beetle!\""
+    },
+    {
+      "id": "p9",
+      "speaker": "Tula",
+      "speakerZh": "田鼠图拉",
+      "text": "(sighing) \"The bridge is the other way. Milo is waiting behind the fern. But perhaps you can come back when there is less to hear.\""
+    },
+    {
+      "id": "p10",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Bixby returned proudly an hour later. He had found a bridge, a hill, and three beetles. He had not found Tula. On the path, he met Grandma Bat, who had silver tips on her ears and calm yellow eyes."
+    },
+    {
+      "id": "p11",
+      "speaker": "Grandma Bat",
+      "speakerZh": "蝙蝠奶奶",
+      "text": "(gently) \"You have been flying very fast, Bixby. Where were you going?\""
+    },
+    {
+      "id": "p12",
+      "speaker": "Bixby",
+      "speakerZh": "小蝙蝠比克西",
+      "text": "\"To help Tula. But I could not hear her properly. There were beetles and rain and thunder and a woodpecker and my own echo. Grandma, how can I hear one small voice in such a noisy wood?\""
+    },
+    {
+      "id": "p13",
+      "speaker": "Grandma Bat",
+      "speakerZh": "蝙蝠奶奶",
+      "text": "\"Perhaps you do not need to hear the whole wood. Perhaps you need to listen to one small voice. Hearing is when sounds come to your ears. Listening is when you give one sound your attention.\""
+    },
+    {
+      "id": "p14",
+      "speaker": "Bixby",
+      "speakerZh": "小蝙蝠比克西",
+      "text": "(tilting his head) \"One sound? But how do I choose?\""
+    },
+    {
+      "id": "p15",
+      "speaker": "Grandma Bat",
+      "speakerZh": "蝙蝠奶奶",
+      "text": "\"You do not choose the loudest. You choose the one that matters. Now, let us find Tula and ask what she needs. This time, wait until she has finished.\""
+    },
+    {
+      "id": "p16",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "They found Tula beside a large fern. Bixby landed on a low branch. He folded his wings, took a slow breath, and looked only at Tula."
+    },
+    {
+      "id": "p17",
+      "speaker": "Tula",
+      "speakerZh": "田鼠图拉",
+      "text": "(very quietly) \"Milo is behind this fern. The bluebells are by the old oak, but there are two oaks. The right one has a little hollow and a bell made from a snail shell. I keep turning left when I should turn right.\""
+    },
+    {
+      "id": "p18",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Bixby heard every word. He did not chase a single beetle. When Tula stopped, he thought carefully before answering."
+    },
+    {
+      "id": "p19",
+      "speaker": "Bixby",
+      "speakerZh": "小蝙蝠比克西",
+      "text": "\"I can hear water dripping inside the hollow oak. And I can hear a tiny bell made from a snail shell. It is just to the left of the big oak, not the right. I will show you.\""
+    },
+    {
+      "id": "p20",
+      "speaker": "Tula",
+      "speakerZh": "田鼠图拉",
+      "text": "(smiling) \"Thank you, Bixby. You heard me!\""
+    },
+    {
+      "id": "p21",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Before they could leave, a sharp gust swept through the wood. Rain came down in silver sheets. Thunder shook the branches, and the path disappeared behind a curtain of water. Somewhere in the darkness, Milo gave a small, frightened cry."
+    },
+    {
+      "id": "p22",
+      "speaker": "Tula",
+      "speakerZh": "田鼠图拉",
+      "text": "\"Milo! Milo, stay where you are! I am coming!\""
+    },
+    {
+      "id": "p23",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Bixby's ears filled with noises. Rain. Wind. Thunder. Branches creaking. His own frightened echo. He began to dart after every cry, but Grandma Bat held up one wing."
+    },
+    {
+      "id": "p24",
+      "speaker": "Grandma Bat",
+      "speakerZh": "蝙蝠奶奶",
+      "text": "\"One voice, Bixby. Let the others grow quiet. Which sound belongs to Milo?\""
+    },
+    {
+      "id": "p25",
+      "speaker": "Bixby",
+      "speakerZh": "小蝙蝠比克西",
+      "text": "(closing his eyes and taking a slow breath) \"Milo squeaks twice when he is scared. Once when he is cold. I will listen for the little squeak after the thunder.\""
+    },
+    {
+      "id": "p26",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Thunder boomed. Rain drummed. Bixby stayed still. Then, beneath it all, he heard it: a tiny squeak, a pause, and another tiny squeak."
+    },
+    {
+      "id": "p27",
+      "speaker": "Bixby",
+      "speakerZh": "小蝙蝠比克西",
+      "text": "\"There! Under the crooked branch! Tula, follow the sound of my voice, not the path. I am here!\""
+    },
+    {
+      "id": "p28",
+      "speaker": "Tula",
+      "speakerZh": "田鼠图拉",
+      "text": "(following Bixby's steady call) \"I hear you! I am coming! Milo, hold on!\""
+    },
+    {
+      "id": "p29",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Under the crooked branch sat Milo, soaked and shivering beside a broken twig. Tula wrapped him in her scarf. Bixby led them both to the shelter of the old oak, calling out slowly so they could follow."
+    },
+    {
+      "id": "p30",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Inside the hollow oak, the rain sounded far away. Milo spotted the little snail-shell bell hanging from a twig. With one gentle tap of Bixby's wing, it made a soft, clear chime."
+    },
+    {
+      "id": "p31",
+      "speaker": "Milo",
+      "speakerZh": "小米洛",
+      "text": "(wrapped in the warm scarf) \"I heard that bell all evening. I was trying to reach it. Then the rain came, and I could not find the path.\""
+    },
+    {
+      "id": "p32",
+      "speaker": "Tula",
+      "speakerZh": "田鼠图拉",
+      "text": "\"Bixby heard what Milo and I were saying. All this time, there were so many loud sounds. But he chose to listen to us.\""
+    },
+    {
+      "id": "p33",
+      "speaker": "Bixby",
+      "speakerZh": "小蝙蝠比克西",
+      "text": "(his ears warm with pride) \"I still hear the rain and the thunder and a beetle somewhere. But I do not have to follow them all. I can stay here, with you, and listen.\""
+    },
+    {
+      "id": "p34",
+      "speaker": "Grandma Bat",
+      "speakerZh": "蝙蝠奶奶",
+      "text": "(smiling) \"And what did you hear, little bat?\""
+    },
+    {
+      "id": "p35",
+      "speaker": "Bixby",
+      "speakerZh": "小蝙蝠比克西",
+      "text": "(patiently listening as Milo's frightened squeaks became soft, sleepy sounds) \"The bell. The rain. Milo's breathing. And Tula saying, 'We are safe now.' That is the quietest song in the wood - and my favourite one.\""
+    }
+  ]
+}
