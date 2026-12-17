@@ -1,0 +1,259 @@
+{
+  "id": "story-043",
+  "title": "The Little Dolphin Who Made It Fair",
+  "titleZh": "懂得公平的小海豚",
+  "theme": "公平",
+  "themeEn": "Fairness",
+  "publishDate": "2026-12-17",
+  "coverEmoji": "🐬",
+  "coverImage": "assets/images/story-043-cover.png",
+  "illustrations": [
+    {
+      "paragraphId": "p5",
+      "image": "assets/images/story-043-scene-1.png",
+      "alt": "A cheerful young bottlenose dolphin with a smooth grey-blue back and a friendly smile swimming in sunlit turquoise water above a colourful coral reef, a cluster of smooth shiny sea-glass stones in greens, blues and golds glowing on the white sand below, curious bright eyes, bubbles and tiny fish around, children's book cartoon vector illustration, bold clean outlines, flat bright colours, simple friendly shapes, cheerful palette of ocean blue, coral pink and sunny yellow, ONLY one little dolphin and small fish, NO humans, NO text"
+    },
+    {
+      "paragraphId": "p20",
+      "image": "assets/images/story-043-scene-2.png",
+      "alt": "A wise old green sea turtle with a mossy shell sitting calmly on the sandy sea floor beside a young grey-blue dolphin, both looking at a small pile of smooth shiny sea-glass stones divided into three neat little groups, warm sunbeams streaming through clear turquoise water, a small orange clownfish and a little pufferfish watching nearby, children's book cartoon vector illustration, bold clean outlines, flat bright colours, simple friendly shapes, cheerful palette of ocean blue, coral pink and sunny yellow, ONLY one dolphin, one old turtle, one clownfish and one pufferfish, NO humans, NO text"
+    },
+    {
+      "paragraphId": "p33",
+      "image": "assets/images/story-043-scene-3.png",
+      "alt": "A young grey-blue dolphin, a small orange clownfish with white stripes and a round little pufferfish sitting together in a happy circle on the sandy sea floor, each with a small share of smooth shiny sea-glass stones in front of them, all smiling warmly, glowing sunlight filtering down through turquoise water, coral and seagrass around them, children's book cartoon vector illustration, bold clean outlines, flat bright colours, simple friendly shapes, cheerful palette of ocean blue, coral pink and sunny yellow, ONLY one dolphin, one clownfish and one pufferfish, NO other animals, NO humans, NO text"
+    }
+  ],
+  "summary": "On a warm coral reef, a young dolphin named Pip loves collecting smooth, shiny sea-glass stones. One morning a low tide leaves a whole sandbar sparkling with them, and the friends agree on a simple rule: whoever swims fastest may take the most. Pip is the fastest, and he scoops up nearly every stone, leaving Nori the clownfish with two and Bubbles the pufferfish with none. 'That's not fair!' cry his friends, but Pip cannot see what he did wrong — he won, didn't he? With patient help from Grandpa Shell, the oldest turtle on the reef, Pip learns that fairness is not giving everyone exactly the same thing. It is giving everyone a fair chance, noticing what each friend truly needs, and taking turns. Pip makes a new plan: share by need and let a different friend choose first each time. He discovers that a fair share leaves everyone smiling — including himself.",
+  "moral": "Pip learned that being fair does not mean everyone gets exactly the same thing. It means everyone gets a fair chance, everyone is noticed, and everyone has a turn. Taking the most for yourself because you are the fastest or the strongest might feel like winning, but a win that leaves your friends with nothing is not worth keeping. When Pip began to notice what his friends needed and gave each a fair share, he found something far brighter than any shiny stone: friends who wanted to keep playing beside him. Fairness turns a treasure that one dolphin hoards into a day that a whole reef enjoys together.",
+  "moralZh": "皮普明白了，公平并不是让每个人得到完全一样的东西，而是每个人都有公平的机会、都被看见、都能轮到自己。因为自己最快最强就拿走最多，看上去像是赢了，可一场让朋友们一无所有的“胜利”，并不值得拥有。当皮普开始留意朋友们真正需要什么、给每个人一份公平的份额时，他找到了比任何闪亮石头都更明亮的东西：愿意一直陪他玩下去的朋友。公平，把一块被独占的宝贝，变成了一整个礁石海湾共同开心的一天。",
+  "vocabulary": [
+    { "word": "fair", "phonetic": "/feə(r)/", "meaning": "公平的；合理的" },
+    { "word": "unfair", "phonetic": "/ˌʌnˈfeə(r)/", "meaning": "不公平的" },
+    { "word": "fairness", "phonetic": "/ˈfeənəs/", "meaning": "公平；公正" },
+    { "word": "chance", "phonetic": "/tʃɑːns/", "meaning": "机会" },
+    { "word": "turn", "phonetic": "/tɜːn/", "meaning": "轮到；轮流" },
+    { "word": "equal", "phonetic": "/ˈiːkwəl/", "meaning": "相等的；平等的" },
+    { "word": "share", "phonetic": "/ʃeə(r)/", "meaning": "一份；分享" },
+    { "word": "shiny", "phonetic": "/ˈʃaɪni/", "meaning": "闪亮的；有光泽的" },
+    { "word": "treasure", "phonetic": "/ˈtreʒə(r)/", "meaning": "珍宝；宝藏" },
+    { "word": "reef", "phonetic": "/riːf/", "meaning": "珊瑚礁；礁石" },
+    { "word": "hollow", "phonetic": "/ˈhɒləʊ/", "meaning": "洞穴；凹处" },
+    { "word": "notice", "phonetic": "/ˈnəʊtɪs/", "meaning": "注意到；察觉" },
+    { "word": "divide", "phonetic": "/dɪˈvaɪd/", "meaning": "分配；分开" },
+    { "word": "need", "phonetic": "/niːd/", "meaning": "需要；需要的东西" },
+    { "word": "together", "phonetic": "/təˈɡeðə(r)/", "meaning": "一起；共同" }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Far out in the blue sea, where the coral grows in fingers of pink and gold, lived a young dolphin named Pip. Pip had a smooth grey back, a quick little smile, and a very special hobby. He collected shiny stones."
+    },
+    {
+      "id": "p2",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Not just any stones. Pip looked for smooth, rounded pieces of sea glass, made soft and bright by the waves. Some were green as seaweed, some were blue as the sky, and one was the colour of the sun. Pip kept them all in a secret hollow under a ledge of coral."
+    },
+    {
+      "id": "p3",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Every morning, before the other fish woke, Pip swam the whole reef to find a new one. He never told anyone about his hollow. To Pip, a treasure was something you found first and kept for yourself."
+    },
+    {
+      "id": "p4",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Then one morning, the tide went out farther than anyone could remember. A wide sandbar appeared, and it was sprinkled with shiny stones — hundreds of them, glittering green and blue and gold in the sun. All the friends came to see."
+    },
+    {
+      "id": "p5",
+      "speaker": "Nori",
+      "speakerZh": "小丑鱼诺里",
+      "text": "(bouncing up and down in excitement) \"Look at them all! What should we do? There is more than we have ever seen!\""
+    },
+    {
+      "id": "p6",
+      "speaker": "Bubbles",
+      "speakerZh": "小河豚巴布斯",
+      "text": "(a round little pufferfish, blinking) \"Let us race for them! Whoever swims fastest gets the most. That is fair, isn't it?\""
+    },
+    {
+      "id": "p7",
+      "speaker": "Pip",
+      "speakerZh": "小海豚皮普",
+      "text": "(grinning, already stretching his flippers) \"A race? Then the stones are as good as mine! Nobody swims faster than I do. Ready... go!\""
+    },
+    {
+      "id": "p8",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Zip! Pip shot across the sandbar like a silver arrow. Round and round he swam, scooping up the best stones in his mouth and piling them in a glittering heap. By the time Nori and Bubbles arrived, the sandbar looked almost empty."
+    },
+    {
+      "id": "p9",
+      "speaker": "Nori",
+      "speakerZh": "小丑鱼诺里",
+      "text": "(looking at the two small stones left for her) \"Pip! You took nearly all of them! I only found two little ones.\""
+    },
+    {
+      "id": "p10",
+      "speaker": "Bubbles",
+      "speakerZh": "小河豚巴布斯",
+      "text": "(puffing up, upset) \"And I found none! Not one! I need bright stones for my shell garden. This is not fair!\""
+    },
+    {
+      "id": "p11",
+      "speaker": "Pip",
+      "speakerZh": "小海豚皮普",
+      "text": "(guarding his heap) \"It is fair! We raced, and I won. The fastest gets the most. That was the rule.\""
+    },
+    {
+      "id": "p12",
+      "speaker": "Nori",
+      "speakerZh": "小丑鱼诺里",
+      "text": "\"But you are always the fastest, Pip. If the fastest gets the most, you will always get everything, and we will always get nothing. Is that really a fair rule?\""
+    },
+    {
+      "id": "p13",
+      "speaker": "Pip",
+      "speakerZh": "小海豚皮普",
+      "text": "(frowning) \"I found them fair and square. I do not see what I did wrong.\""
+    },
+    {
+      "id": "p14",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "Pip looked at his great heap of stones. They were beautiful. So why did Nori and Bubbles look so unhappy? A slow, kind voice answered the question from the rocks above."
+    },
+    {
+      "id": "p15",
+      "speaker": "Grandpa Shell",
+      "speakerZh": "海龟爷爷",
+      "text": "(settling slowly onto the sand) \"Good morning, little ones. I heard a word I love drift down from the sandbar — fair. Tell me, Pip, what does fair mean to you?\""
+    },
+    {
+      "id": "p16",
+      "speaker": "Pip",
+      "speakerZh": "小海豚皮普",
+      "text": "\"It means the winner gets the prize, Grandpa. I won the race, so the stones are mine.\""
+    },
+    {
+      "id": "p17",
+      "speaker": "Grandpa Shell",
+      "speakerZh": "海龟爷爷",
+      "text": "\"Ah. Then in every race, the small ones and the slow ones would always go home empty. Tell me, is a rule that leaves your friends with nothing a good rule?\""
+    },
+    {
+      "id": "p18",
+      "speaker": "Bubbles",
+      "speakerZh": "小河豚巴布斯",
+      "text": "(nodding quickly) \"That is what I said! But Pip says I am just sore because I lost.\""
+    },
+    {
+      "id": "p19",
+      "speaker": "Pip",
+      "speakerZh": "小海豚皮普",
+      "text": "(quietly) \"I did win, Grandpa. I suppose... I just did not think about how much they wanted the stones too.\""
+    },
+    {
+      "id": "p20",
+      "speaker": "Grandpa Shell",
+      "speakerZh": "海龟爷爷",
+      "text": "\"That is the first step, Pip — noticing. Now listen carefully. Fairness does not mean giving everyone exactly the same thing. It means giving everyone a fair chance, noticing what each friend needs, and letting everyone have a turn.\""
+    },
+    {
+      "id": "p21",
+      "speaker": "Nori",
+      "speakerZh": "小丑鱼诺里",
+      "text": "\"So I do not need the same number as Pip? I just need enough to decorate our nest?\""
+    },
+    {
+      "id": "p22",
+      "speaker": "Grandpa Shell",
+      "speakerZh": "海龟爷爷",
+      "text": "\"Exactly, Nori. A fair share is not always an equal share. Bubbles needs bright stones for his garden. You need enough for your nest. Pip has a whole hollow already — he needed the fewest of all.\""
+    },
+    {
+      "id": "p23",
+      "speaker": "Pip",
+      "speakerZh": "小海豚皮普",
+      "text": "(looking down at his heap) \"I have twenty stones in my hollow. I really do not need these. I was just... collecting them because I could.\""
+    },
+    {
+      "id": "p24",
+      "speaker": "Bubbles",
+      "speakerZh": "小河豚巴布斯",
+      "text": "(hopefully) \"Does that mean we can start again? With a fairer rule?\""
+    },
+    {
+      "id": "p25",
+      "speaker": "Pip",
+      "speakerZh": "小海豚皮普",
+      "text": "(brightening) \"Yes! Let us divide them by what each of us needs. Nori picks enough for her nest, Bubbles picks enough for his garden, and I will take only the three prettiest for my hollow.\""
+    },
+    {
+      "id": "p26",
+      "speaker": "Nori",
+      "speakerZh": "小丑鱼诺里",
+      "text": "\"And next time, can we take turns choosing first? So it is not always the fastest who goes first?\""
+    },
+    {
+      "id": "p27",
+      "speaker": "Pip",
+      "speakerZh": "小海豚皮普",
+      "text": "\"Yes! That is even better. Today Bubbles chooses first, tomorrow you do, and the next day I do. Everyone gets a turn.\""
+    },
+    {
+      "id": "p28",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "So they divided the shiny stones into three small, fair piles. Pip pushed a good share toward Nori with his nose, and another toward Bubbles. He kept three for himself — and they were quite beautiful enough."
+    },
+    {
+      "id": "p29",
+      "speaker": "Bubbles",
+      "speakerZh": "小河豚巴布斯",
+      "text": "(delighted, arranging his stones) \"Look at my garden! It has never been so bright. Thank you, Pip. This is much better than racing.\""
+    },
+    {
+      "id": "p30",
+      "speaker": "Nori",
+      "speakerZh": "小丑鱼诺里",
+      "text": "\"Our nest will be the best in the whole reef! And we all have stones. Nobody is left with nothing.\""
+    },
+    {
+      "id": "p31",
+      "speaker": "Pip",
+      "speakerZh": "小海豚皮普",
+      "text": "(swimming in a happy circle around his friends) \"I thought sharing out the stones would leave me with less. But I have three lovely ones, and two friends smiling at me. I have never felt so rich.\""
+    },
+    {
+      "id": "p32",
+      "speaker": "Grandpa Shell",
+      "speakerZh": "海龟爷爷",
+      "text": "(smiling warmly) \"That is the finest thing you could have found today, little dolphin. Not the biggest heap — the fairest one.\""
+    },
+    {
+      "id": "p33",
+      "speaker": "Narrator",
+      "speakerZh": "旁白",
+      "text": "The three friends spent the rest of the morning playing together on the warm sandbar, taking turns choosing the next shiny stone. The stones glittered in the sun, but the brightest thing there was the way the friends laughed together."
+    },
+    {
+      "id": "p34",
+      "speaker": "Pip",
+      "speakerZh": "小海豚皮普",
+      "text": "\"Grandpa Shell, you were right. Fairness is not about getting the most. It is about making sure nobody is left out.\""
+    },
+    {
+      "id": "p35",
+      "speaker": "Grandpa Shell",
+      "speakerZh": "海龟爷爷",
+      "text": "\"Then remember it always, Pip. A treasure shared fairly grows bigger every time you give a friend a turn.\""
+    }
+  ]
+}
